@@ -181,7 +181,7 @@ MoneyManagerApp/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/MoneyManagerApp.git
+git clone https://github.com/JeanyAurellia/MoneyManagerApp.git
 ```
 
 2. Open the project in Xcode:
@@ -197,14 +197,6 @@ open MoneyManagerApp.xcodeproj
 
 4. Build and run the app using `Cmd + R`.
 
-## Requirements ✅
-
-| Requirement | Version |
-| --- | --- |
-| macOS | `TODO: Add minimum macOS version` |
-| Xcode | `TODO: Add Xcode version` |
-| iOS Deployment Target | `TODO: Add minimum iOS version` |
-| Swift | `TODO: Add Swift version` |
 
 Recommended setup:
 
@@ -250,52 +242,10 @@ Recommended setup:
 - Add onboarding screens for first-time users.
 - Add dark mode screenshot assets to the README.
 
-## Contributing 🤝
-
-Contributions are welcome. If you would like to improve this project, please follow these steps:
-
-1. Fork the repository.
-2. Create a new feature branch:
-
-```bash
-git checkout -b feature/your-feature-name
-```
-
-3. Commit your changes:
-
-```bash
-git commit -m "Add your feature"
-```
-
-4. Push the branch:
-
-```bash
-git push origin feature/your-feature-name
-```
-
-5. Open a pull request.
-
-Before submitting a pull request, make sure the project builds successfully in Xcode and that your changes are scoped, readable, and documented where necessary.
-
-## License 📄
-
-`TODO: Add license information`
-
-Suggested license for open-source portfolio projects: **MIT License**.
-
-If you choose MIT, create a `LICENSE` file and update this section:
-
-```text
-This project is licensed under the MIT License. See the LICENSE file for details.
-```
-
 ## Author Information 👤
 
-**Author:** `TODO: Add your name`  
-**GitHub:** `TODO: Add your GitHub profile URL`  
-**LinkedIn:** `TODO: Add your LinkedIn profile URL`  
-**Portfolio:** `TODO: Add your portfolio website`  
-**Email:** `TODO: Add contact email`
+**Author:** `Jeany Aurellia`
+**Email:** `jeanyaurellia@gmail.com`
 
 ---
 
