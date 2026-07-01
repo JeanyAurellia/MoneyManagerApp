@@ -1,0 +1,554 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09386C34C03D930576B9B37B /* Wallet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3355CB466A0467DAFBCC8B3F /* Wallet.swift */; };
+		0E36CCC37C1DF929D035914B /* Budget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D6947BAF2F532F8F3F6153F /* Budget.swift */; };
+		1A6CB973E4942CDEF0049C4B /* AddBudgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 813F75A2F68E11A979CB898A /* AddBudgetView.swift */; };
+		1F423397921A401DD0A60683 /* SummaryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A80DA8AC6BBE155B2D74C66F /* SummaryCard.swift */; };
+		280A57D8B645E4467E50CC15 /* DebtListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60B393DE33A4EE5E1C45C10E /* DebtListView.swift */; };
+		389957AB23C2C7E1E8DDA20E /* AddWalletView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5C8DE64F513A0DCE5B42507 /* AddWalletView.swift */; };
+		40A085DC82D55C5D58A3CEC1 /* DebtViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31048017D14E6FF44935F13B /* DebtViewModels.swift */; };
+		48FA8C67CA9FC0DC87E2E557 /* MoneyCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC8D5B3F01259B93E44D4BA9 /* MoneyCategory.swift */; };
+		48FADDB2EAD17F57D825456D /* BudgetViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2220305249D40699307E113 /* BudgetViewModels.swift */; };
+		4C211DD37BE2C89316035F33 /* TransactionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F78BD1E5FCE03A7AC268000E /* TransactionListView.swift */; };
+		535F69EF2CBCC0F7B2B0D3D0 /* TransactionRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 481B4C9FEE1DF57970E37C3C /* TransactionRow.swift */; };
+		656014F9D4D23E7F72C2F42A /* BudgetCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 694DB8F13743A3FA054C492B /* BudgetCalculator.swift */; };
+		69AE66188541694C3117E425 /* MoneyEnums.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29B148D2CA5BC6A54B2FFB9E /* MoneyEnums.swift */; };
+		6B4483547E7139664A9BA0FE /* PayDebtView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E56A9D648F07212D3C0F11 /* PayDebtView.swift */; };
+		7036D27A75CE6F691076453D /* ReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7E82C4041D477253194C4CE /* ReportView.swift */; };
+		7A46A7CFCD888BB0E4F5031A /* DebtDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE1378EDAF84ADE135F50FD4 /* DebtDetailView.swift */; };
+		7B582E6BB35D8BEA24A78646 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB64D0A94D9571BE361B0FC6 /* DashboardViewModel.swift */; };
+		81871A905A56BD5132B2271E /* AddDebtView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27404D783145F70E2DAA1AB3 /* AddDebtView.swift */; };
+		8338B968FFACD6204F60C026 /* DebtRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 696272A05DA060678D3E3D07 /* DebtRecord.swift */; };
+		8D5EE8168607A0114E39F9F0 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A56BAD74A1AD2C02249EF5 /* DashboardView.swift */; };
+		974FE397692C5ED848C377B2 /* BudgetListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D8023F4D21D72FE04DFE4C2 /* BudgetListView.swift */; };
+		9B26C03553F0E2B5BF6D8D1F /* AddTransactionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC9AE6DDDBE693675541AF8F /* AddTransactionViewModel.swift */; };
+		A00000000000000000000001 /* IncomeSourcePlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000011 /* IncomeSourcePlan.swift */; };
+		A00000000000000000000002 /* IncomeSourceViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000012 /* IncomeSourceViewModels.swift */; };
+		A00000000000000000000003 /* IncomeSourceSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000013 /* IncomeSourceSettingsView.swift */; };
+		A1B2C3D4E5F60718293A4B5C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B1C2D3E4F5061728394A5B6C /* Assets.xcassets */; };
+		A33C7200DD742705B63226C9 /* WalletListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439BD88A41389A6BDF047039 /* WalletListView.swift */; };
+		A3C907360221AC474DF33FE2 /* DebtPayment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DC13B32C5770A317BD7BC0F /* DebtPayment.swift */; };
+		A5A11B976902E853C26FBBFF /* AppDataSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A63E0D2E5537B3D9C6507454 /* AppDataSeeder.swift */; };
+		AB78A9F2F966AC7552E6AEFC /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD73A96F38A6FB5B24AB2E46 /* RootTabView.swift */; };
+		B6AC7E5CDD703BAE46A80EDB /* MoneyCalendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD329234168033A43B8EDFA0 /* MoneyCalendar.swift */; };
+		C9C6623E35314131F9C4EE9D /* AddTransactionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2248FACC66E4579B6C441654 /* AddTransactionView.swift */; };
+		CEEDB606AD2CA43DD0AB9662 /* WalletViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5D9F386F1C5940A90B00020 /* WalletViewModels.swift */; };
+		CEF54346E5434A871C7CC801 /* BudgetTransferView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B8A1ADF4D433C479FA3A315 /* BudgetTransferView.swift */; };
+		D457EC1ED3A795412FC96A1C /* MoneyManagerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9DEFA24D035748BA5BE791E /* MoneyManagerApp.swift */; };
+		E5FF0E6C922251A530B16B89 /* ReportViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93CCEDEA149855362F7BABB6 /* ReportViewModel.swift */; };
+		F906C262B474A6E12061F5E1 /* MoneyTransaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2BEE7F72694B076B090F2E3 /* MoneyTransaction.swift */; };
+		F9B1602C4C693DEC6B3AE04C /* MoneyFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6481AAC81233156A7F7526C6 /* MoneyFormat.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0D6947BAF2F532F8F3F6153F /* Budget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Budget.swift; sourceTree = "<group>"; };
+		2248FACC66E4579B6C441654 /* AddTransactionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTransactionView.swift; sourceTree = "<group>"; };
+		27404D783145F70E2DAA1AB3 /* AddDebtView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddDebtView.swift; sourceTree = "<group>"; };
+		29B148D2CA5BC6A54B2FFB9E /* MoneyEnums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyEnums.swift; sourceTree = "<group>"; };
+		2B8A1ADF4D433C479FA3A315 /* BudgetTransferView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetTransferView.swift; sourceTree = "<group>"; };
+		31048017D14E6FF44935F13B /* DebtViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebtViewModels.swift; sourceTree = "<group>"; };
+		3355CB466A0467DAFBCC8B3F /* Wallet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Wallet.swift; sourceTree = "<group>"; };
+		439BD88A41389A6BDF047039 /* WalletListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletListView.swift; sourceTree = "<group>"; };
+		481B4C9FEE1DF57970E37C3C /* TransactionRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionRow.swift; sourceTree = "<group>"; };
+		60B393DE33A4EE5E1C45C10E /* DebtListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebtListView.swift; sourceTree = "<group>"; };
+		6481AAC81233156A7F7526C6 /* MoneyFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyFormat.swift; sourceTree = "<group>"; };
+		694DB8F13743A3FA054C492B /* BudgetCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetCalculator.swift; sourceTree = "<group>"; };
+		696272A05DA060678D3E3D07 /* DebtRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebtRecord.swift; sourceTree = "<group>"; };
+		6D8023F4D21D72FE04DFE4C2 /* BudgetListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetListView.swift; sourceTree = "<group>"; };
+		7DC13B32C5770A317BD7BC0F /* DebtPayment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebtPayment.swift; sourceTree = "<group>"; };
+		813F75A2F68E11A979CB898A /* AddBudgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddBudgetView.swift; sourceTree = "<group>"; };
+		93CCEDEA149855362F7BABB6 /* ReportViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportViewModel.swift; sourceTree = "<group>"; };
+		A00000000000000000000011 /* IncomeSourcePlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IncomeSourcePlan.swift; sourceTree = "<group>"; };
+		A00000000000000000000012 /* IncomeSourceViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IncomeSourceViewModels.swift; sourceTree = "<group>"; };
+		A00000000000000000000013 /* IncomeSourceSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IncomeSourceSettingsView.swift; sourceTree = "<group>"; };
+		A2220305249D40699307E113 /* BudgetViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetViewModels.swift; sourceTree = "<group>"; };
+		A63E0D2E5537B3D9C6507454 /* AppDataSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDataSeeder.swift; sourceTree = "<group>"; };
+		A80DA8AC6BBE155B2D74C66F /* SummaryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SummaryCard.swift; sourceTree = "<group>"; };
+		A97C29AD63741CF438998CE6 /* MoneyManagerApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoneyManagerApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B1C2D3E4F5061728394A5B6C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B7E82C4041D477253194C4CE /* ReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportView.swift; sourceTree = "<group>"; };
+		B9DEFA24D035748BA5BE791E /* MoneyManagerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyManagerApp.swift; sourceTree = "<group>"; };
+		BC8D5B3F01259B93E44D4BA9 /* MoneyCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyCategory.swift; sourceTree = "<group>"; };
+		BD73A96F38A6FB5B24AB2E46 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		C4E56A9D648F07212D3C0F11 /* PayDebtView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PayDebtView.swift; sourceTree = "<group>"; };
+		CB64D0A94D9571BE361B0FC6 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		CC9AE6DDDBE693675541AF8F /* AddTransactionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTransactionViewModel.swift; sourceTree = "<group>"; };
+		CD329234168033A43B8EDFA0 /* MoneyCalendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyCalendar.swift; sourceTree = "<group>"; };
+		E5D9F386F1C5940A90B00020 /* WalletViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletViewModels.swift; sourceTree = "<group>"; };
+		F1A56BAD74A1AD2C02249EF5 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		F2BEE7F72694B076B090F2E3 /* MoneyTransaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoneyTransaction.swift; sourceTree = "<group>"; };
+		F5C8DE64F513A0DCE5B42507 /* AddWalletView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddWalletView.swift; sourceTree = "<group>"; };
+		F78BD1E5FCE03A7AC268000E /* TransactionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionListView.swift; sourceTree = "<group>"; };
+		FE1378EDAF84ADE135F50FD4 /* DebtDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebtDetailView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		29B2D46AA747A59804D46E1F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5928955287B8089ED2177128 = {
+			isa = PBXGroup;
+			children = (
+				D685C104AFFBCF83C7CB0FB6 /* MoneyManagerApp */,
+				BF7A2D27A78D590BDEF15AF2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000021 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0D6947BAF2F532F8F3F6153F /* Budget.swift */,
+				7DC13B32C5770A317BD7BC0F /* DebtPayment.swift */,
+				696272A05DA060678D3E3D07 /* DebtRecord.swift */,
+				BC8D5B3F01259B93E44D4BA9 /* MoneyCategory.swift */,
+				29B148D2CA5BC6A54B2FFB9E /* MoneyEnums.swift */,
+				F2BEE7F72694B076B090F2E3 /* MoneyTransaction.swift */,
+				A00000000000000000000011 /* IncomeSourcePlan.swift */,
+				3355CB466A0467DAFBCC8B3F /* Wallet.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000022 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A63E0D2E5537B3D9C6507454 /* AppDataSeeder.swift */,
+				694DB8F13743A3FA054C492B /* BudgetCalculator.swift */,
+				CD329234168033A43B8EDFA0 /* MoneyCalendar.swift */,
+				6481AAC81233156A7F7526C6 /* MoneyFormat.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000023 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				CC9AE6DDDBE693675541AF8F /* AddTransactionViewModel.swift */,
+				A2220305249D40699307E113 /* BudgetViewModels.swift */,
+				CB64D0A94D9571BE361B0FC6 /* DashboardViewModel.swift */,
+				31048017D14E6FF44935F13B /* DebtViewModels.swift */,
+				93CCEDEA149855362F7BABB6 /* ReportViewModel.swift */,
+				A00000000000000000000012 /* IncomeSourceViewModels.swift */,
+				E5D9F386F1C5940A90B00020 /* WalletViewModels.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000024 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F1A56BAD74A1AD2C02249EF5 /* DashboardView.swift */,
+				BD73A96F38A6FB5B24AB2E46 /* RootTabView.swift */,
+				A00000000000000000000025 /* Budget */,
+				A00000000000000000000026 /* Components */,
+				A00000000000000000000027 /* Debt */,
+				A00000000000000000000028 /* Report */,
+				A00000000000000000000029 /* Settings */,
+				A0000000000000000000002A /* Transactions */,
+				A0000000000000000000002B /* Wallet */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000025 /* Budget */ = {
+			isa = PBXGroup;
+			children = (
+				813F75A2F68E11A979CB898A /* AddBudgetView.swift */,
+				6D8023F4D21D72FE04DFE4C2 /* BudgetListView.swift */,
+				2B8A1ADF4D433C479FA3A315 /* BudgetTransferView.swift */,
+			);
+			path = Budget;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000026 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A80DA8AC6BBE155B2D74C66F /* SummaryCard.swift */,
+				481B4C9FEE1DF57970E37C3C /* TransactionRow.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000027 /* Debt */ = {
+			isa = PBXGroup;
+			children = (
+				27404D783145F70E2DAA1AB3 /* AddDebtView.swift */,
+				FE1378EDAF84ADE135F50FD4 /* DebtDetailView.swift */,
+				60B393DE33A4EE5E1C45C10E /* DebtListView.swift */,
+				C4E56A9D648F07212D3C0F11 /* PayDebtView.swift */,
+			);
+			path = Debt;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000028 /* Report */ = {
+			isa = PBXGroup;
+			children = (
+				B7E82C4041D477253194C4CE /* ReportView.swift */,
+			);
+			path = Report;
+			sourceTree = "<group>";
+		};
+		A00000000000000000000029 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000013 /* IncomeSourceSettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		A0000000000000000000002A /* Transactions */ = {
+			isa = PBXGroup;
+			children = (
+				2248FACC66E4579B6C441654 /* AddTransactionView.swift */,
+				F78BD1E5FCE03A7AC268000E /* TransactionListView.swift */,
+			);
+			path = Transactions;
+			sourceTree = "<group>";
+		};
+		A0000000000000000000002B /* Wallet */ = {
+			isa = PBXGroup;
+			children = (
+				F5C8DE64F513A0DCE5B42507 /* AddWalletView.swift */,
+				439BD88A41389A6BDF047039 /* WalletListView.swift */,
+			);
+			path = Wallet;
+			sourceTree = "<group>";
+		};
+		BF7A2D27A78D590BDEF15AF2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A97C29AD63741CF438998CE6 /* MoneyManagerApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D685C104AFFBCF83C7CB0FB6 /* MoneyManagerApp */ = {
+			isa = PBXGroup;
+			children = (
+				B1C2D3E4F5061728394A5B6C /* Assets.xcassets */,
+				B9DEFA24D035748BA5BE791E /* MoneyManagerApp.swift */,
+				A00000000000000000000021 /* Models */,
+				A00000000000000000000022 /* Services */,
+				A00000000000000000000023 /* ViewModels */,
+				A00000000000000000000024 /* Views */,
+			);
+			path = MoneyManagerApp;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* MoneyManagerApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F707ED8CFBC457F7F618ECA6 /* Build configuration list for PBXNativeTarget "MoneyManagerApp" */;
+			buildPhases = (
+				E7209FB05162B7572F88D05E /* Sources */,
+				C1D2E3F405162738495A6B7C /* Resources */,
+				29B2D46AA747A59804D46E1F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MoneyManagerApp;
+			productName = MoneyManagerApp;
+			productReference = A97C29AD63741CF438998CE6 /* MoneyManagerApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = CB7CBE0C3B42E7D081FECC31 /* Build configuration list for PBXProject "MoneyManagerApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5928955287B8089ED2177128;
+			productRefGroup = BF7A2D27A78D590BDEF15AF2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* MoneyManagerApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C1D2E3F405162738495A6B7C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D4E5F60718293A4B5C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E7209FB05162B7572F88D05E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E36CCC37C1DF929D035914B /* Budget.swift in Sources */,
+				A3C907360221AC474DF33FE2 /* DebtPayment.swift in Sources */,
+				8338B968FFACD6204F60C026 /* DebtRecord.swift in Sources */,
+				48FA8C67CA9FC0DC87E2E557 /* MoneyCategory.swift in Sources */,
+				69AE66188541694C3117E425 /* MoneyEnums.swift in Sources */,
+				F906C262B474A6E12061F5E1 /* MoneyTransaction.swift in Sources */,
+				09386C34C03D930576B9B37B /* Wallet.swift in Sources */,
+				D457EC1ED3A795412FC96A1C /* MoneyManagerApp.swift in Sources */,
+				A5A11B976902E853C26FBBFF /* AppDataSeeder.swift in Sources */,
+				656014F9D4D23E7F72C2F42A /* BudgetCalculator.swift in Sources */,
+				B6AC7E5CDD703BAE46A80EDB /* MoneyCalendar.swift in Sources */,
+				F9B1602C4C693DEC6B3AE04C /* MoneyFormat.swift in Sources */,
+				9B26C03553F0E2B5BF6D8D1F /* AddTransactionViewModel.swift in Sources */,
+				48FADDB2EAD17F57D825456D /* BudgetViewModels.swift in Sources */,
+				7B582E6BB35D8BEA24A78646 /* DashboardViewModel.swift in Sources */,
+				40A085DC82D55C5D58A3CEC1 /* DebtViewModels.swift in Sources */,
+				E5FF0E6C922251A530B16B89 /* ReportViewModel.swift in Sources */,
+				CEEDB606AD2CA43DD0AB9662 /* WalletViewModels.swift in Sources */,
+				1A6CB973E4942CDEF0049C4B /* AddBudgetView.swift in Sources */,
+				974FE397692C5ED848C377B2 /* BudgetListView.swift in Sources */,
+				CEF54346E5434A871C7CC801 /* BudgetTransferView.swift in Sources */,
+				1F423397921A401DD0A60683 /* SummaryCard.swift in Sources */,
+				535F69EF2CBCC0F7B2B0D3D0 /* TransactionRow.swift in Sources */,
+				8D5EE8168607A0114E39F9F0 /* DashboardView.swift in Sources */,
+				81871A905A56BD5132B2271E /* AddDebtView.swift in Sources */,
+				7A46A7CFCD888BB0E4F5031A /* DebtDetailView.swift in Sources */,
+				280A57D8B645E4467E50CC15 /* DebtListView.swift in Sources */,
+				6B4483547E7139664A9BA0FE /* PayDebtView.swift in Sources */,
+				7036D27A75CE6F691076453D /* ReportView.swift in Sources */,
+				AB78A9F2F966AC7552E6AEFC /* RootTabView.swift in Sources */,
+				C9C6623E35314131F9C4EE9D /* AddTransactionView.swift in Sources */,
+				4C211DD37BE2C89316035F33 /* TransactionListView.swift in Sources */,
+				389957AB23C2C7E1E8DDA20E /* AddWalletView.swift in Sources */,
+				A33C7200DD742705B63226C9 /* WalletListView.swift in Sources */,
+				A00000000000000000000001 /* IncomeSourcePlan.swift in Sources */,
+				A00000000000000000000002 /* IncomeSourceViewModels.swift in Sources */,
+				A00000000000000000000003 /* IncomeSourceSettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		17234DA728CB8FFFA593E13A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B756M5W2CA;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jeany.MoneyManagerApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		339F2120A275E8028CC42767 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B756M5W2CA;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jeany.MoneyManagerApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7BF40F069D95C38DE60AA602 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EC86DC4F4B4C60C3EC031655 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CB7CBE0C3B42E7D081FECC31 /* Build configuration list for PBXProject "MoneyManagerApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC86DC4F4B4C60C3EC031655 /* Debug */,
+				7BF40F069D95C38DE60AA602 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F707ED8CFBC457F7F618ECA6 /* Build configuration list for PBXNativeTarget "MoneyManagerApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				339F2120A275E8028CC42767 /* Debug */,
+				17234DA728CB8FFFA593E13A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
