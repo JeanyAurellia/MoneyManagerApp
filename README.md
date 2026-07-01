@@ -1,7 +1,7 @@
 # Money Manager 💰
 
 <p align="center">
-  <img src="./docs/preview/money-manager-banner.png" alt="Money Manager project banner" width="100%" />
+  <img src="./docs/preview/money-manager-banner.svg" alt="Money Manager project banner" width="100%" />
 </p>
 
 <p align="center">
@@ -15,8 +15,6 @@
   <a href="#installation-guide">Installation</a> •
   <a href="#usage-guide">Usage</a>
 </p>
-
-> **Preview image placeholder:** Replace `./docs/preview/money-manager-banner.png` with your actual project banner, app mockup, or App Store-style preview image.
 
 ## Project Description
 
@@ -45,27 +43,31 @@ This project is suitable as a portfolio project, recruiter-facing iOS sample, or
 
 ## Screenshots Section 📱
 
-> Add screenshots after capturing the app from the iOS Simulator or a physical device.
+The screenshots below show the current dark-mode iOS interface captured from the app.
 
-| Dashboard | Transactions | Budget |
-| --- | --- | --- |
-| `docs/screenshots/dashboard.png` | `docs/screenshots/transactions.png` | `docs/screenshots/budget.png` |
+| Dashboard | Wallet |
+| --- | --- |
+| <img src="./docs/screenshots/dashboard.png" alt="Money Manager dashboard screenshot" width="220" /> | <img src="./docs/screenshots/wallet.png" alt="Money Manager wallet screenshot" width="220" /> |
 
-| Wallets | Reports | Debt |
-| --- | --- | --- |
-| `docs/screenshots/wallets.png` | `docs/screenshots/reports.png` | `docs/screenshots/debt.png` |
+| Report | More |
+| --- | --- |
+| <img src="./docs/screenshots/report.png" alt="Money Manager report screenshot" width="220" /> | <img src="./docs/screenshots/more.png" alt="Money Manager more menu screenshot" width="220" /> |
 
-Suggested screenshot folder:
+Additional screenshots to add later:
+
+- Transactions screen
+- Budget screen
+- Debt screen
+
+Screenshot folder:
 
 ```text
 docs/
 └── screenshots/
     ├── dashboard.png
-    ├── transactions.png
-    ├── budget.png
-    ├── wallets.png
-    ├── reports.png
-    └── debt.png
+    ├── wallet.png
+    ├── report.png
+    └── more.png
 ```
 
 ## Technology Stack 🛠️
