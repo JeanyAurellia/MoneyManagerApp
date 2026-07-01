@@ -4,9 +4,14 @@ import SwiftData
 struct AddWalletView: View {
     @Environment(\.dismiss) private var dismiss
     @Environment(\.modelContext) private var modelContext
-    @State private var viewModel = AddWalletViewModel()
+    @State private var viewModel: AddWalletViewModel
 
     var wallet: Wallet? = nil
+
+    init(wallet: Wallet? = nil) {
+        self.wallet = wallet
+        _viewModel = State(initialValue: AddWalletViewModel(wallet: wallet))
+    }
 
     private var isEditing: Bool { wallet != nil }
 
@@ -43,7 +48,6 @@ struct AddWalletView: View {
                     }
                 }
             }
-            .onAppear { viewModel.load(wallet: wallet) }
         }
     }
 }

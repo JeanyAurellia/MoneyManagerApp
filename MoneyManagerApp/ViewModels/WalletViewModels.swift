@@ -8,6 +8,10 @@ final class AddWalletViewModel {
     var balance = ""
     var icon = "wallet.pass"
 
+    init(wallet: Wallet? = nil) {
+        load(wallet: wallet)
+    }
+
     var numericBalance: Double { Double(balance) ?? 0 }
 
     func load(wallet: Wallet?) {

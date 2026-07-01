@@ -4,15 +4,28 @@ import SwiftData
 struct WalletListView: View {
     @Environment(\.modelContext) private var modelContext
     @Query(sort: \Wallet.name) private var wallets: [Wallet]
-    @State private var showAdd = false
-    @State private var selectedWallet: Wallet?
+    @State private var activeSheet: WalletSheet?
+
+    private enum WalletSheet: Identifiable {
+        case add
+        case edit(Wallet)
+
+        var id: String {
+            switch self {
+            case .add:
+                return "add"
+            case .edit(let wallet):
+                return wallet.uid
+            }
+        }
+    }
 
     var body: some View {
         NavigationStack {
             List {
                 ForEach(wallets) { wallet in
                     Button {
-                        selectedWallet = wallet
+                        activeSheet = .edit(wallet)
                     } label: {
                         HStack {
                             Image(systemName: wallet.icon)
@@ -40,10 +53,14 @@ struct WalletListView: View {
                 }
             }
             .navigationTitle("Wallet")
-            .toolbar { Button { showAdd = true } label: { Image(systemName: "plus") } }
-            .sheet(isPresented: $showAdd) { AddWalletView() }
-            .sheet(item: $selectedWallet) { wallet in
-                AddWalletView(wallet: wallet)
+            .toolbar { Button { activeSheet = .add } label: { Image(systemName: "plus") } }
+            .sheet(item: $activeSheet) { sheet in
+                switch sheet {
+                case .add:
+                    AddWalletView()
+                case .edit(let wallet):
+                    AddWalletView(wallet: wallet)
+                }
             }
         }
     }
